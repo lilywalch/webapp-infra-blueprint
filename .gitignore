@@ -1,0 +1,45 @@
+# ==== OS ====
+.DS_Store
+Thumbs.db
+
+# ==== IDE ====
+.vscode/
+.idea/
+
+# ==== Terraform ====
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+crash.*.log
+*.tfvars
+
+# ==== Secrets / Keys ====
+*.pem
+*.key
+*.crt
+*.env
+.env.*
+.aws/
+credentials
+aws-credentials
+vault_pass.txt
+*.vault
+secrets.yml
+
+# ==== Ansible ====
+*.retry
+
+# ==== Logs & Backups ====
+*.log
+logs/
+backup/
+*.tar.gz
+
+# ==== Python / Node ====
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+
